@@ -97,9 +97,9 @@ Everything profiled for American Express Global Business Travel is published on 
 - [American Express Global Business Travel Third Party Acknowledgement API](https://apis.io/apis/amex-gbt/amex-gbt-third-party-acknowledgement-api/) — The Third Party Acknowledgement API from American Express Global Business Travel — 1 operation(s) for third party acknowledgement.
 - [American Express Global Business Travel Transaction Service Controller API](https://apis.io/apis/amex-gbt/amex-gbt-transaction-service-controller-api/) — Transaction data operations
 - [American Express Global Business Travel Validation API](https://apis.io/apis/amex-gbt/amex-gbt-validation-api/) — Validation interface that will request authorization of booking based on the data provided at checkout time.This is only an example. The path and the host…
-- [American Express Global Business Travel Availability Probes Controller API](https://apis.io/apis/amex-gbt/amex-gbt-availability-probes-controller-api/) — The availability-probes-controller API from American Express Global Business Travel, for availability-probes-controller.
-- [American Express Global Business Travel Gdpr Controller API](https://apis.io/apis/amex-gbt/amex-gbt-gdpr-controller-api/) — The gdpr-controller API from American Express Global Business Travel, for gdpr-controller.
-- [American Express Global Business Travel Version Controller API](https://apis.io/apis/amex-gbt/amex-gbt-version-controller-api/) — The version-controller API from American Express Global Business Travel, for version-controller.
+- [American Express Global Business Travel Availability Probes Controller API](https://apis.io/apis/amex-gbt/amex-gbt-availability-probes-controller-api/) — The availability-probes-controller API from American Express Global Business Travel — 2 operation(s) for availability-probes-controller.
+- [American Express Global Business Travel Gdpr Controller API](https://apis.io/apis/amex-gbt/amex-gbt-gdpr-controller-api/) — The gdpr-controller API from American Express Global Business Travel — 1 operation(s) for gdpr-controller.
+- [American Express Global Business Travel Version Controller API](https://apis.io/apis/amex-gbt/amex-gbt-version-controller-api/) — The version-controller API from American Express Global Business Travel — 1 operation(s) for version-controller.
 
 ### Published properties
 
