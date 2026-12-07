@@ -76,7 +76,6 @@ Everything profiled for American Express Global Business Travel is published on 
 
 - [American Express Global Business Travel Agent Assist Notes API](https://apis.io/apis/amex-gbt/amex-gbt-agent-assist-notes-api/) — The Agent Assist Notes API from American Express Global Business Travel — 1 operation(s) for agent assist notes.
 - [American Express Global Business Travel Approval API](https://apis.io/apis/amex-gbt/amex-gbt-approval-api/) — Approval interface that will get approval custom detail from external client based on the booking data passed in request
-- [American Express Global Business Travel Availability Probes Controller API](https://apis.io/apis/amex-gbt/amex-gbt-availability-probes-controller-api/) — The availability-probes-controller API from American Express Global Business Travel — 2 operation(s) for availability-probes-controller.
 - [American Express Global Business Travel bookings v1 API](https://apis.io/apis/amex-gbt/amex-gbt-bookings-v1-api/) — The bookings v1 API from American Express Global Business Travel — 12 operation(s) for bookings v1.
 - [American Express Global Business Travel bookings v2 API](https://apis.io/apis/amex-gbt/amex-gbt-bookings-v2-api/) — The bookings v2 API from American Express Global Business Travel — 2 operation(s) for bookings v2.
 - [American Express Global Business Travel Company Details API](https://apis.io/apis/amex-gbt/amex-gbt-company-details-api/) — The Company Details API from American Express Global Business Travel — 2 operation(s) for company details.
@@ -86,7 +85,6 @@ Everything profiled for American Express Global Business Travel is published on 
 - [American Express Global Business Travel DutyOfCare Data API](https://apis.io/apis/amex-gbt/amex-gbt-dutyofcare-data-api/) — The DutyOfCare Data API from American Express Global Business Travel — 2 operation(s) for dutyofcare data.
 - [American Express Global Business Travel Ecommerce Settings Controller API](https://apis.io/apis/amex-gbt/amex-gbt-ecommerce-settings-controller-api/) — The ecommerce-settings-controller API from American Express Global Business Travel — 2 operation(s) for ecommerce-settings-controller.
 - [American Express Global Business Travel Expense SPI API](https://apis.io/apis/amex-gbt/amex-gbt-expense-spi-api/) — Push Expense and Subscription Operation. This is only an example. The path and the host are specific for each implementor. However, the model is fixed and…
-- [American Express Global Business Travel Gdpr Controller API](https://apis.io/apis/amex-gbt/amex-gbt-gdpr-controller-api/) — The gdpr-controller API from American Express Global Business Travel — 1 operation(s) for gdpr-controller.
 - [American Express Global Business Travel Pos Iata Controller API](https://apis.io/apis/amex-gbt/amex-gbt-pos-iata-controller-api/) — The pos-iata-controller API from American Express Global Business Travel — 1 operation(s) for pos-iata-controller.
 - [American Express Global Business Travel Receipts API](https://apis.io/apis/amex-gbt/amex-gbt-receipts-api/) — The receipts API from American Express Global Business Travel — 1 operation(s) for receipts.
 - [American Express Global Business Travel Redirection Controller API](https://apis.io/apis/amex-gbt/amex-gbt-redirection-controller-api/) — The redirection-controller API from American Express Global Business Travel — 2 operation(s) for redirection-controller.
@@ -99,7 +97,9 @@ Everything profiled for American Express Global Business Travel is published on 
 - [American Express Global Business Travel Third Party Acknowledgement API](https://apis.io/apis/amex-gbt/amex-gbt-third-party-acknowledgement-api/) — The Third Party Acknowledgement API from American Express Global Business Travel — 1 operation(s) for third party acknowledgement.
 - [American Express Global Business Travel Transaction Service Controller API](https://apis.io/apis/amex-gbt/amex-gbt-transaction-service-controller-api/) — Transaction data operations
 - [American Express Global Business Travel Validation API](https://apis.io/apis/amex-gbt/amex-gbt-validation-api/) — Validation interface that will request authorization of booking based on the data provided at checkout time.This is only an example. The path and the host…
-- [American Express Global Business Travel Version Controller API](https://apis.io/apis/amex-gbt/amex-gbt-version-controller-api/) — The version-controller API from American Express Global Business Travel — 1 operation(s) for version-controller.
+- [American Express Global Business Travel Availability Probes Controller API](https://apis.io/apis/amex-gbt/amex-gbt-availability-probes-controller-api/) — The availability-probes-controller API from American Express Global Business Travel, for availability-probes-controller.
+- [American Express Global Business Travel Gdpr Controller API](https://apis.io/apis/amex-gbt/amex-gbt-gdpr-controller-api/) — The gdpr-controller API from American Express Global Business Travel, for gdpr-controller.
+- [American Express Global Business Travel Version Controller API](https://apis.io/apis/amex-gbt/amex-gbt-version-controller-api/) — The version-controller API from American Express Global Business Travel, for version-controller.
 
 ### Published properties
 
@@ -121,7 +121,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Amex Gbt Agentic Access](https://apis.io/agentic-access/amex-gbt/amex-gbt-agentic-access/)
+- [American Express Global Business Travel Agentic Access](https://apis.io/agentic-access/amex-gbt/amex-gbt-agentic-access/)
+
+#### JSON Schema (44)
+
+The data models the API reads and writes.
+
+- [Agent_Assist_Notes](https://apis.io/schemas/amex-gbt/amex-gbt-agent-assist-notes/)
+- [Air_transaction_response](https://apis.io/schemas/amex-gbt/amex-gbt-air-transaction-response/)
+- [ApprovalRequest](https://apis.io/schemas/amex-gbt/amex-gbt-approval-request/)
+- [BookingProduct](https://apis.io/schemas/amex-gbt/amex-gbt-booking-product/)
+- [Car](https://apis.io/schemas/amex-gbt/amex-gbt-car/)
+- [Car_transaction_response](https://apis.io/schemas/amex-gbt/amex-gbt-car-transaction-response/)
+- [CDFDefinitions](https://apis.io/schemas/amex-gbt/amex-gbt-cdf-definitions/)
+- [CDFValueResponse](https://apis.io/schemas/amex-gbt/amex-gbt-cdf-value/)
+- [CdfValueLinks](https://apis.io/schemas/amex-gbt/amex-gbt-cdf-value-links/)
+- [CDFValuesResponse](https://apis.io/schemas/amex-gbt/amex-gbt-cdf-values-response/)
+- [Validation Request](https://apis.io/schemas/amex-gbt/amex-gbt-cdfvalidation-request/)
+- [Validation Response](https://apis.io/schemas/amex-gbt/amex-gbt-cdfvalidation-response/)
+- [Company_Display_Name](https://apis.io/schemas/amex-gbt/amex-gbt-company-display-name/)
+- [Company_Search_Response](https://apis.io/schemas/amex-gbt/amex-gbt-company-search-response/)
+- [Duty_of_Care_Request_Bean](https://apis.io/schemas/amex-gbt/amex-gbt-duty-of-care-request-bean/)
+- [Duty_Of_Care_Response_Bean](https://apis.io/schemas/amex-gbt/amex-gbt-duty-of-care-response-bean/)
+- [ECommerceAuditApiResponse](https://apis.io/schemas/amex-gbt/amex-gbt-ecommerce-audit-api-response/)
+- [ECommerceSettingsApiResponse](https://apis.io/schemas/amex-gbt/amex-gbt-ecommerce-settings-api-response/)
+- [ErrorNode](https://apis.io/schemas/amex-gbt/amex-gbt-error-node/)
+- [Expense](https://apis.io/schemas/amex-gbt/amex-gbt-expense/)
+- [ExternalApprovalDetailsResponse](https://apis.io/schemas/amex-gbt/amex-gbt-external-approval-details-response/)
+- [Fee_transaction_response](https://apis.io/schemas/amex-gbt/amex-gbt-fee-transaction-response/)
+- [Flight](https://apis.io/schemas/amex-gbt/amex-gbt-flight/)
+- [GbtCapAckRequest](https://apis.io/schemas/amex-gbt/amex-gbt-gbt-cap-ack-request/)
+- [GlobalGround](https://apis.io/schemas/amex-gbt/amex-gbt-global-ground/)
+- …and 19 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Amex Gbt Context](https://apis.io/jsonld/amex-gbt/amex-gbt-context/)
 
 #### Collections (17)
 
@@ -145,41 +182,51 @@ Postman and Open Collection request collections.
 - [Egencia User Sync API](https://apis.io/collections/amex-gbt/open-amex-gbt-user-sync-api/)
 - [Validation SPI](https://apis.io/collections/amex-gbt/open-amex-gbt-validation-spi/)
 
-#### Overlays (17)
+#### Overlays (21)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Amex Gbt Approval Customisation Spi Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-approval-customisation-spi-overlay/)
-- [Amex Gbt Approval Workflow Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-approval-workflow-api-overlay/)
-- [Amex Gbt Booking Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-booking-api-overlay/)
-- [Amex Gbt Cancellation Deletion Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-cancellation-deletion-api-overlay/)
-- [Amex Gbt Company Cdf Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-company-cdf-api-overlay/)
-- [Amex Gbt Company Info Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-company-info-api-overlay/)
-- [Amex Gbt Duty Of Care Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-duty-of-care-api-overlay/)
-- [Amex Gbt Expense Spi Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-expense-spi-overlay/)
-- [Amex Gbt Receipt Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-receipt-api-overlay/)
-- [Amex Gbt Reporting Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-reporting-api-overlay/)
-- [Amex Gbt Service Bi Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-service-bi-overlay/)
-- [Amex Gbt Service Company Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-service-company-overlay/)
-- [Amex Gbt Service Dutyofcare Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-service-dutyofcare-overlay/)
-- [Amex Gbt Service Openconnect Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-service-openconnect-overlay/)
-- [Amex Gbt Sso Context Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-sso-context-api-overlay/)
-- [Amex Gbt User Sync Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-user-sync-api-overlay/)
-- [Amex Gbt Validation Spi Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-validation-spi-overlay/)
+- [American Express Global Business Travel Approval Customisation Spi Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-approval-customisation-spi-overlay/)
+- [American Express Global Business Travel Approval Workflow Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-approval-workflow-api-overlay/)
+- [American Express Global Business Travel Availability Probes Controller Api Certification Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-availability-probes-controller-api-certification-overlay/)
+- [American Express Global Business Travel Booking Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-booking-api-overlay/)
+- [American Express Global Business Travel Cancellation Deletion Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-cancellation-deletion-api-overlay/)
+- [American Express Global Business Travel Company Cdf Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-company-cdf-api-overlay/)
+- [American Express Global Business Travel Company Details Api Certification Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-company-details-api-certification-overlay/)
+- [American Express Global Business Travel Company Info Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-company-info-api-overlay/)
+- [American Express Global Business Travel Duty Of Care Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-duty-of-care-api-overlay/)
+- [American Express Global Business Travel Ecommerce Settings Controller Api Certification Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-ecommerce-settings-controller-api-certification-overlay/)
+- [American Express Global Business Travel Expense Spi Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-expense-spi-overlay/)
+- [American Express Global Business Travel Receipt Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-receipt-api-overlay/)
+- [American Express Global Business Travel Reporting Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-reporting-api-overlay/)
+- [American Express Global Business Travel Service Bi Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-service-bi-overlay/)
+- [American Express Global Business Travel Service Company Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-service-company-overlay/)
+- [American Express Global Business Travel Service Dutyofcare Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-service-dutyofcare-overlay/)
+- [American Express Global Business Travel Service Openconnect Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-service-openconnect-overlay/)
+- [American Express Global Business Travel Sso Context Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-sso-context-api-overlay/)
+- [American Express Global Business Travel User Sync Api Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-user-sync-api-overlay/)
+- [American Express Global Business Travel Validation Spi Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-validation-spi-overlay/)
+- [American Express Global Business Travel Version Controller Api Certification Overlay](https://apis.io/overlays/amex-gbt/amex-gbt-version-controller-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [American Express Global Business Travel API Rules](https://apis.io/rules/amex-gbt/amex-gbt-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Amex Gbt Authentication](https://apis.io/security/amex-gbt/amex-gbt-authentication/)
-- [Amex Gbt Domain Security](https://apis.io/security/amex-gbt/amex-gbt-domain-security/)
-- [Amex Gbt Vulnerability Disclosure](https://apis.io/security/amex-gbt/amex-gbt-vulnerability-disclosure/)
+- [American Express Global Business Travel Authentication](https://apis.io/security/amex-gbt/amex-gbt-authentication/)
+- [American Express Global Business Travel Domain Security](https://apis.io/security/amex-gbt/amex-gbt-domain-security/)
+- [American Express Global Business Travel Vulnerability Disclosure](https://apis.io/security/amex-gbt/amex-gbt-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Amex Gbt Scopes](https://apis.io/scopes/amex-gbt/amex-gbt-scopes/)
+- [American Express Global Business Travel Scopes](https://apis.io/scopes/amex-gbt/amex-gbt-scopes/)
 
 ## Where to find this API
 
